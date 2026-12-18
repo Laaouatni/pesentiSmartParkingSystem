@@ -1,0 +1,16 @@
+[submodule "pesentiCameraParcheggioApp"]
+	path = pesentiCameraParcheggioApp
+	url = https://github.com/Laaouatni/pesentiCameraParcheggioApp.git
+	branch = main
+[submodule "pesentiEsp32ClientParcheggio"]
+	path = pesentiEsp32ClientParcheggio
+	url = https://github.com/Laaouatni/pesentiEsp32ClientParcheggio.git
+	branch = main
+[submodule "pesentiTelecomandoParcheggio"]
+	path = pesentiTelecomandoParcheggio
+	url = https://github.com/Laaouatni/pesentiTelecomandoParcheggio.git
+	branch = main
+[submodule "pesentiNodeJsWsMiddleware"]
+	path = pesentiNodeJsWsMiddleware
+	url = https://github.com/Laaouatni/pesentiNodeJsWsMiddleware.git
+	branch = main
