@@ -23,6 +23,8 @@ comandi attraverso il middleware.
 
 ## Architettura
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/laaouatni/pesentismartparkingsystem?utm_source=readme&utm_medium=badge)
+
 ```mermaid
 flowchart LR
     Camera["App camera nel browser<br/>HTML, CSS, JavaScript"]
