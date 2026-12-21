@@ -23,7 +23,7 @@ comandi attraverso il middleware.
 
 ## Architettura
 
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/laaouatni/pesentismartparkingsystem?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of laaouatni/pesentismartparkingsystem](https://gitdiagram.com/laaouatni/pesentismartparkingsystem/diagram.png)](https://gitdiagram.com/laaouatni/pesentismartparkingsystem?utm_source=readme&utm_medium=picture)
 
 ```mermaid
 flowchart LR
