@@ -1,4 +1,5 @@
 # Pesenti Smart Parking System
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/pesentiSmartParkingSystem)
 
 
 [![Architecture diagram of laaouatni/pesentismartparkingsystem](https://gitdiagram.com/laaouatni/pesentismartparkingsystem/diagram.png)](https://gitdiagram.com/laaouatni/pesentismartparkingsystem?utm_source=readme&utm_medium=picture)
